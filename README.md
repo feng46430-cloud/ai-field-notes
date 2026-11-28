@@ -55,6 +55,8 @@
   立项前部署物理审计：砍掉自相矛盾的本地桥接层，提前规避 WebGL 中文输入法、字体体积与穿墙感知死穴 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 - **15 · [AI-NPC 真机试玩 6 大翻车点：死词表、空槽死循环、实体串人与反向教演法](./notes/15-npc-dialogue-six-live-playtest-pitfalls.md)**  
   无锁离线 Roslyn 编译、互斥三桶法破 8B 布尔 Yes-Bias、动态 2-gram 防偷漏、玩家实名隔离与双向禁教演法门禁 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
+- **16 · [当 AI 帮你“修完 Bug”之后：静默瘫痪的死代码、2-gram 误杀与回流的症状黑名单](./notes/16-when-ai-fixes-create-silent-regressions.md)**  
+  删上游词表致下游传话/警觉静默失活、3 个 2-gram 高频误杀、门禁回流症状黑名单与全连接脏拓扑底图清理 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 
 ---
 
