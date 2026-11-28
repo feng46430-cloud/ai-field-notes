@@ -53,6 +53,8 @@
   外源绝对路径卡死沙盒、Windows Job Object 静默杀后台推理服务、CLI 静默截断与拒绝伪造事后分刀回滚 · 出处：[`ai-engineering-portfolio / 04`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/04-systems-benchmark-and-governance)
 - **14 · [当 AI 画出“完美架构图”：一面承诺纯静态网页秒开，一面画了本地 HTTP 服务](./notes/14-physically-contradictory-architecture-diagrams.md)**  
   立项前部署物理审计：砍掉自相矛盾的本地桥接层，提前规避 WebGL 中文输入法、字体体积与穿墙感知死穴 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
+- **15 · [AI-NPC 真机试玩 6 大翻车点：死词表、空槽死循环、实体串人与反向教演法](./notes/15-npc-dialogue-six-live-playtest-pitfalls.md)**  
+  无锁离线 Roslyn 编译、互斥三桶法破 8B 布尔 Yes-Bias、动态 2-gram 防偷漏、玩家实名隔离与双向禁教演法门禁 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 
 ---
 
