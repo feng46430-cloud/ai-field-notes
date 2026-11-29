@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 620" width="980" height="620">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .title { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 20px; font-weight: 700; fill: #f0f6fc; }
+      .sub { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 13px; fill: #8b949e; }
+      .node-title { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 15px; font-weight: 700; fill: #f0f6fc; }
+      .node-desc { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 12.5px; fill: #c9d1d9; }
+      .badge { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 11.5px; font-weight: 700; }
+      .edge-lbl { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #d2a8ff; }
+      .edge-ok { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #3fb950; }
+      .edge-err { font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #f85149; }
+      .line { stroke: #6e7681; stroke-width: 2; fill: none; }
+      .line-ok { stroke: #3fb950; stroke-width: 2.2; fill: none; }
+      .line-err { stroke: #f85149; stroke-width: 2.2; fill: none; stroke-dasharray: 6 4; }
+      .line-fb { stroke: #d2a8ff; stroke-width: 2; fill: none; stroke-dasharray: 6 4; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6e7681"/>
+    </marker>
+    <marker id="arrow-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3fb950"/>
+    </marker>
+    <marker id="arrow-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f85149"/>
+    </marker>
+    <marker id="arrow-fb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d2a8ff"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect class="bg" x="0" y="0" width="980" height="620" rx="14"/>
+
+  <!-- Header -->
+  <text class="title" x="36" y="42">AGY 四层人机协作治理与自进化架构（52.8 KB → 25.7 KB 保真脱水版）</text>
+  <text class="sub" x="36" y="64">高频被动红线 100% 常驻防漏触发 · 机械脚本退出码 0/1 兜底 · 写审物理隔离 · 4 重滤网防规则发胖</text>
+
+  <!-- Node 0: User Input -->
+  <rect x="260" y="84" width="320" height="44" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.8"/>
+  <text class="node-title" x="420" y="111" text-anchor="middle">用户提出需求、方案或拍板决策</text>
+
+  <!-- Arrow U -> L1 -->
+  <path class="line" d="M 420 128 L 420 154" marker-end="url(#arrow)"/>
+
+  <!-- Layer 1: Always-on Thin Constitution -->
+  <rect x="130" y="156" width="580" height="64" rx="10" fill="#1c2536" stroke="#58a6ff" stroke-width="2"/>
+  <text class="node-title" x="420" y="182" text-anchor="middle">第 1 层：全局常驻薄宪法（25.7 KB · always_on 100% 必读）</text>
+  <text class="node-desc" x="420" y="205" text-anchor="middle">G0-G15 硬流程 · 根因反补丁 · 数据物理隔离 · G12 一图/倒金字塔 ELI5</text>
+
+  <!-- Arrows L1 -> L2 & L3 -->
+  <path class="line" d="M 300 220 L 300 238 L 210 238 L 210 256" marker-end="url(#arrow)"/>
+  <path class="line" d="M 540 220 L 540 238 L 590 238 L 590 256" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2: Project AGENTS.md -->
+  <rect x="44" y="258" width="332" height="66" rx="10" fill="#161b22" stroke="#79c0ff" stroke-width="1.6"/>
+  <text class="node-title" x="210" y="285" text-anchor="middle">第 2 层：项目专属 AGENTS.md</text>
+  <text class="node-desc" x="210" y="308" text-anchor="middle">SSOT 零重复继承 · 仅写本项目工程红线 P1-P5</text>
+
+  <!-- Layer 3: On-Demand Skills -->
+  <rect x="410" y="258" width="360" height="66" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.6"/>
+  <text class="node-title" x="590" y="285" text-anchor="middle">第 3 层：按需工具 Skill（低频显式触发）</text>
+  <text class="node-desc" x="590" y="308" text-anchor="middle">同步 agy-sync · 红队 · 简历 · 定时雷达，平时 0 正文开销</text>
+
+  <!-- Arrows L2/L3 -> L4 -->
+  <path class="line" d="M 210 324 L 210 342 L 360 342 L 360 360" marker-end="url(#arrow)"/>
+  <path class="line" d="M 590 324 L 590 342 L 480 342 L 480 360" marker-end="url(#arrow)"/>
+
+  <!-- Layer 4: Deterministic Mechanical Gates -->
+  <rect x="130" y="362" width="580" height="64" rx="10" fill="#1b2a22" stroke="#3fb950" stroke-width="2"/>
+  <text class="node-title" x="420" y="388" text-anchor="middle">第 4 层：0-Token 机械硬门禁（脚本与 CI 退出码 0 / 1 卡死）</text>
+  <text class="node-desc" x="420" y="411" text-anchor="middle">check_contracts.ps1 离线编译 · verify.yml 公开防泄密/UTF-8 · pre_debate_scan.py 巡检</text>
+
+  <!-- Arrow L4 -> G15 -->
+  <path class="line" d="M 420 426 L 420 454" marker-end="url(#arrow)"/>
+
+  <!-- G15 Gate -->
+  <rect x="190" y="456" width="460" height="58" rx="28" fill="#271d36" stroke="#d2a8ff" stroke-width="2.2"/>
+  <text class="node-title" x="420" y="481" text-anchor="middle">G15 独立只读安检员（写审物理隔离 · 含视觉真渲校验）</text>
+  <text class="node-desc" x="420" y="502" text-anchor="middle">严禁干活的自己验自己 · 核验隐私、数字口径、死链与渲染零截断</text>
+
+  <!-- Branch Left: PASS -->
+  <path class="line-ok" d="M 310 514 L 310 538 L 230 538 L 230 554" marker-end="url(#arrow-ok)"/>
+  <rect x="64" y="526" width="198" height="20" rx="4" fill="#0d1117"/>
+  <text class="edge-ok" x="163" y="540" text-anchor="middle">PASS_TO_PUSH / PASS_AUDIT</text>
+  <rect x="44" y="556" width="372" height="46" rx="10" fill="#12261e" stroke="#3fb950" stroke-width="1.8"/>
+  <text class="node-title" x="230" y="584" text-anchor="middle">安全交付 · 自动同步 GitHub 与 Google Drive</text>
+
+  <!-- Branch Right: FAIL / MISTAKE -->
+  <path class="line-err" d="M 530 514 L 530 538 L 630 538 L 630 554" marker-end="url(#arrow-err)"/>
+  <rect x="546" y="526" width="124" height="20" rx="4" fill="#0d1117"/>
+  <text class="edge-err" x="608" y="540" text-anchor="middle">亮红牌 / 线上翻车</text>
+  <rect x="444" y="556" width="372" height="46" rx="10" fill="#2d1619" stroke="#f85149" stroke-width="1.8"/>
+  <text class="node-title" x="630" y="584" text-anchor="middle">G13 4 步回溯 · 错题入库 · 4 重准入滤网</text>
+
+  <!-- Right Feedback Loop Column (clean, generous width, zero overlap) -->
+  <!-- Feedback 1: Mechanical first -> L4 -->
+  <path class="line-fb" d="M 816 572 L 856 572 L 856 394 L 714 394" marker-end="url(#arrow-fb)"/>
+  <rect x="786" y="458" width="144" height="42" rx="6" fill="#0d1117" stroke="#d2a8ff" stroke-width="1"/>
+  <text class="edge-lbl" x="858" y="476" text-anchor="middle">能写代码卡死</text>
+  <text class="edge-lbl" x="858" y="493" text-anchor="middle">就不堆常驻文字</text>
+
+  <!-- Feedback 2: Merge & Prune -> L1 -->
+  <path class="line-fb" d="M 816 588 L 948 588 L 948 188 L 714 188" marker-end="url(#arrow-fb)"/>
+  <rect x="816" y="264" width="150" height="58" rx="6" fill="#0d1117" stroke="#d2a8ff" stroke-width="1"/>
+  <text class="edge-lbl" x="891" y="283" text-anchor="middle">4 重准入滤网</text>
+  <text class="edge-lbl" x="891" y="300" text-anchor="middle">先近义合并扫盘</text>
+  <text class="edge-lbl" x="891" y="317" text-anchor="middle">定量红队消减旧债</text>
+</svg>

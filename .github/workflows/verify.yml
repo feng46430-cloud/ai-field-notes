@@ -27,20 +27,33 @@ jobs:
           root = pathlib.Path('.')
           link_re = re.compile(r'!?\[[^\]]*\]\(([^)#]+)(#[^)]+)?\)')
           secret_re = re.compile(r'(?:sk-[A-Za-z0-9]{16,}|ghp_[A-Za-z0-9]{20,}|AIza[0-9A-Za-z\-_]{20,}|[A-Za-z]:\\Users\\)', re.I)
+          mermaid_block_re = re.compile(r'```mermaid\s*(.*?)```', re.S)
+          mermaid_label_re = re.compile(r'[\[\{\(]"([^"]+)"[\]\}\)]')
           errs = []
           for f in root.rglob('*'):
               if not f.is_file() or '.git' in f.parts:
                   continue
               rel = f.relative_to(root).as_posix()
-              if f.suffix.lower() == '.md':
-                  txt = f.read_text(encoding='utf-8', errors='ignore')
-                  for m in link_re.finditer(txt):
-                      t = m.group(1).strip()
-                      if not t.startswith(('http://', 'https://', 'mailto:')) and not (f.parent / t).resolve().exists():
-                          errs.append(f'BROKEN_LINK:{rel}->{t}')
+              if f.suffix.lower() in {'.md', '.svg'}:
+                  raw = f.read_bytes()
+                  if raw.startswith((b'\xff\xfe', b'\xfe\xff')) or b'\x00' in raw:
+                      errs.append(f'NON_UTF8_OR_NUL:{rel}')
+                      continue
+                  txt = raw.decode('utf-8')
                   hits = secret_re.findall(txt)
                   if hits:
                       errs.append(f'HYGIENE_HIT:{rel}:{hits[:2]}')
+                  if f.suffix.lower() == '.md':
+                      for m in link_re.finditer(txt):
+                          t = m.group(1).strip()
+                          if not t.startswith(('http://', 'https://', 'mailto:')) and not (f.parent / t).resolve().exists():
+                              errs.append(f'BROKEN_LINK:{rel}->{t}')
+                      for mb in mermaid_block_re.finditer(txt):
+                          for lm in mermaid_label_re.finditer(mb.group(1)):
+                              for line in lm.group(1).replace('<br/>', '\n').replace('<br>', '\n').split('\n'):
+                                  cjk = sum(1 for ch in line if '\u4e00' <= ch <= '\u9fff')
+                                  if cjk > 12:
+                                      errs.append(f'MERMAID_CJK_OVERFLOW:{rel}:{line[:16]}...({cjk}>12)')
           if errs:
               print('\n'.join(errs))
               sys.exit(1)
