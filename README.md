@@ -57,6 +57,12 @@
   无锁离线 Roslyn 编译、互斥三桶法破 8B 布尔 Yes-Bias、动态 2-gram 防偷漏、玩家实名隔离与双向禁教演法门禁 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 - **16 · [当 AI 帮你“修完 Bug”之后：静默瘫痪的死代码、2-gram 误杀与回流的症状黑名单](./notes/16-when-ai-fixes-create-silent-regressions.md)**  
   删上游词表致下游传话/警觉静默失活、3 个 2-gram 高频误杀、门禁回流症状黑名单与全连接脏拓扑底图清理 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
+- **17 · [GBNF 严格 JSON 掩码把 8B 小模型憋成“25% 破壁复读机”：原生多轮对齐与台词端解笼（25% → 95%）](./notes/17-gbnf-json-mask-crushes-8b-expression.md)**  
+  历史拼接诱发复读、S5 去严格 JSON 掩码将破壁率从 `25%` 拉至 `95%`（仅在 S3 16-token 门禁保留严 JSON），以及底座金融 RLHF 边界取舍 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
+- **18 · [实战排雷手册与跨轮“防翻烧饼”：从 3 类致命雷到独立只读安检](./notes/18-risk-defusal-playbook-and-readonly-qa.md)**  
+  方向/合规/架构返工三类致命雷一轮扫雷、Decision Lock 防翻案、独立只读安检拦下 4 类 P0 穿帮与双机同步删档陷阱 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
+- **19 · [让非技术读者 10 秒看懂复杂 AI 架构：从术语墙到 GitHub 原生矢量动图](./notes/19-visualizing-ai-architecture-within-github-limits.md)**  
+  策划首页与白皮书分层、三幕记忆灯阵与三轨水坑赛动图编舞、SVG XML/SMIL 校验坑，以及矢量动图与生图模型的分工边界 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 
 ---
 
