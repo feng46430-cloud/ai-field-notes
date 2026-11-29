@@ -31,8 +31,8 @@
   AI 顺着用户捧场容易一起造低配轮子或硬撞已知死胡同（附精排模型负向选型实测） · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 - **04 · [为什么不让同一个 AI 既写又审，以及规则“捏气球效应”](./notes/04-readonly-reviewer-and-whack-a-mole-rules.md)**  
   独立只读复审拦下异步竞态 Bug；用正向机制替代越叠越胖的禁令黑名单 · 出处：[`ai-engineering-portfolio`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/03-deterministic-guardrails)
-- **21 · [把 `AGENTS.md` 从 3 行软口号调成双层宪法与机械门禁](./notes/21-agents-md-evolution-from-3-lines-to-mechanical-gates.md)**  
-  项目仓累计 11 次提交（127 行单体立宪、SSOT 拆层瘦身与后续 9 次实战迭代）：用实测打脸自废旧规、写审分离与退出码 `0/1` 下沉 · 出处：[`ai-engineering-portfolio / 03`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/03-deterministic-guardrails)
+- **21 · [把 `AGENTS.md` 从 3 行软口号调成双层薄宪法与机械门禁](./notes/21-agents-md-evolution-from-3-lines-to-mechanical-gates.md)**  
+  项目仓累计 12 次提交与 6 阶段演进：含实测打脸自废旧规、常驻规则 `52.8 KB → 25.7 KB (-51.3%)` 保真脱水、否定“全拆 Skill”权衡、规则准入 4 重滤网与 `G15` 现场拦截 `trigger: always_on` 漏写案 · 出处：[`ai-engineering-portfolio / 03`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/03-deterministic-guardrails)
 
 ---
 
