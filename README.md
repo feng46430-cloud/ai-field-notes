@@ -42,6 +42,8 @@
   12 次串行压到 4–5 次、解笼恢复纯文本流式直写、隔音室盲投防从众与 Prefix KV Cache 锚定 · 出处：[`ai-engineering-portfolio / 01`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/01-multi-agent-orchestrator)
 - **11 · [让 LLM 管长期状态与当审稿裁判的 5 个反直觉翻车点](./notes/11-llm-state-and-judge-five-pitfalls.md)**  
   空串抹历史、回退楼层留“未来记忆”、裁判解析器把否定句误判为通过的确定性代码锁 · 出处：[`ai-engineering-portfolio / 01`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/01-multi-agent-orchestrator/mve)
+- **20 · [从 3 桶硬开关到 L0/L1 分层迷雾，再到 `<19ms` 离线飞轮门禁实机探针](./notes/20-tiered-fog-and-oid-gate-flywheel-probe.md)**  
+  4 桶互斥门禁与 `L0/L1` 分层雾度（`5% → 70%`），固定权限底盘 × 离线数据飞轮实机探针（提速 12 倍、`0` 泄密），及中文口语嵌入扎堆 `0.804` 等 3 个真坑 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 
 ---
 
