@@ -33,6 +33,8 @@
   独立只读复审拦下异步竞态 Bug；用正向机制替代越叠越胖的禁令黑名单 · 出处：[`ai-engineering-portfolio`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/03-deterministic-guardrails)
 - **21 · [把 `AGENTS.md` 从 3 行软口号调成双层薄宪法与机械门禁](./notes/21-agents-md-evolution-from-3-lines-to-mechanical-gates.md)**  
   项目仓累计 12 次提交与 6 阶段演进：含实测打脸自废旧规、常驻规则 `52.8 KB → 25.7 KB (-51.3%)` 保真脱水、否定“全拆 Skill”权衡、规则准入 4 重滤网与 `G15` 现场拦截 `trigger: always_on` 漏写案 · 出处：[`ai-engineering-portfolio / 03`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/03-deterministic-guardrails)
+- **23 · [从“替身自嗨”到跨厂商“铁面班主任”：AI 协作宪法的二次进化与双系协同路由](./notes/23-cross-vendor-headmaster-and-dual-family-routing.md)**  
+  真机 8B 打假后暴露的软口号与单系盲区复盘：不新增常驻文件原地升级 `G12` ELI5 反过载硬限、新增 `/search` 提示词级拒答补全查证、Gemini × Codex 双系分工与周账本，以及 `--mode whip` 跨厂商只读验尸签字票受控红实录 · 出处：[`ai-engineering-portfolio / 03`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/03-deterministic-guardrails)
 
 ---
 
@@ -46,6 +48,8 @@
   空串抹历史、回退楼层留“未来记忆”、裁判解析器把否定句误判为通过的确定性代码锁 · 出处：[`ai-engineering-portfolio / 01`](https://github.com/feng46430-cloud/ai-engineering-portfolio/tree/main/01-multi-agent-orchestrator/mve)
 - **20 · [从 3 桶硬开关到 L0/L1 分层迷雾，再到 `<19ms` 离线飞轮门禁实机探针](./notes/20-tiered-fog-and-oid-gate-flywheel-probe.md)**  
   4 桶互斥门禁与 `L0/L1` 分层雾度（`5% → 70%`），固定权限底盘 × 离线数据飞轮实机探针（提速 12 倍、`0` 泄密），及中文口语嵌入扎堆 `0.804` 等 3 个真坑 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
+- **22 · [掀掉 AI-NPC 的“问答客服壳”：从光棱镜退化复盘到颜料吞噬凝核与快嘴分波涌现](./notes/22-optical-prism-cognition-and-talker-wave-emergence.md)**  
+  共享客观动态拓扑灯阵 × 双光源干涉 × 二维 `(P, N)` 与 4 条非对称颜料法则 × Talker 快嘴分波吐字推演实录，附 `10/10` 确定性光学 CI 探针与 9 组跨题材天台抽烟盲盒演变对照 · 出处：[`starlight-market-ai-npc-blueprint`](https://github.com/feng46430-cloud/starlight-market-ai-npc-blueprint)
 
 ---
 
